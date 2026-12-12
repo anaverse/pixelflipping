@@ -3,6 +3,10 @@
 Fast, privacy-first image converter and editor that runs entirely in your browser.
 No uploads. No tracking. Just pure pixel precision.
 
+[![Two iPhone HEIC photos and two JPGs dropped in, converted to WEBP in the browser, then stripped of metadata and downloaded as one ZIP](docs/pixelflipping-preview.gif)](docs/pixelflipping-demo.mp4)
+
+*[Watch the 21-second video](docs/pixelflipping-demo.mp4).*
+
 ─────────────────────────────
 
 ## ✨ Features
